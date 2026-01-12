@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Place Order</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="main-header">
+  <h1 class="logo">Place your order</h1>
+
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <nav id="nav-menu">
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="order.html">Order</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+
+<section class="order-form">
+  <input id="name" type="text" placeholder="Your Name">
+  <input id="phone" type="text" placeholder="Phone Number">
+  <input id="phone" type="text" placeholder="Your Address">
+
+  <select id="item">
+    <option>Chocolate Cake</option>
+    <option>Ofada Rice</option>
+    <option>Cookies</option>
+    <option>Pizza</option>
+    <option>Ice-cream</option>
+    <option>Chicken and chips</option>
+  </select>
+
+  <input id="qty" type="number" placeholder="Quantity">
+
+ <button type="button" onclick="placeOrder()">Submit Order</button>
+
+  <p id="result"></p>
+</section>
+<footer class="main-footer">
+  <div class="footer-content">
+    <p>© 2026 Catering & Pastry</p>
+    <!-- <div class="social-links">
+      <a href="#">📘</a>
+      <a href="#">🐦</a>
+      <a href="#">📸</a>
+    </div> -->
+  </div>
+</footer>
+
+<script src="js/order.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>

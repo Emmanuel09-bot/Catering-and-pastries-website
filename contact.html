@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  
+<header class="main-header">
+  <h1 class="logo">Contact us</h1>
+
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+
+  <nav id="nav-menu">
+    <a href="index.html">Home</a>
+    <a href="menu.html">Menu</a>
+    <a href="order.html">Order</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+ 
+
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <p>We’d love to cater for your events and pastries needs.</p>
+
+  <div class="contact-container">
+    <div class="contact-info">
+      <p><strong>Phone:</strong> +234 801 234 5678</p>
+      <p><strong>Email:</strong> sweetbites@gmail.com</p>
+      <p><strong>Location:</strong> Lagos, Nigeria</p>
+    </div>
+
+    <form class="contact-form">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer class="main-footer">
+  <div class="footer-content">
+    <p>© 2026 Catering & Pastry
+    </p>
+    <!-- <div class="social-links">
+      <a href="#">📘</a>
+      <a href="#">🐦</a>
+      <a href="#">📸</a>
+    </div> -->
+  </div>
+</footer>
+
+<script src="js/menu.js"></script>
+<script src="js/order.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>
+
+<script>
+  const form = document.querySelector(".contact-form");
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    const name = form.querySelector('input[type="text"]').value;
+    const email = form.querySelector('input[type="email"]').value;
+    const message = form.querySelector("textarea").value;
+
+    if (name === "" || email === "" || message === "") {
+      alert("Please fill in all fields");
+      return;
+    }
+
+    alert("Thank you! Your message has been sent.");
+
+    form.reset();
+  });
+</script>
